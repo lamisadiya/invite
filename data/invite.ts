@@ -3,7 +3,7 @@ export const invite = {
   groom: "Shadman Azad",
   bride: "Farhat Lamisa Diya",
   dateLabel: "Friday, 1 January 2027",
-  dateISO: "2027-01-01T18:00:00+06:00",
+  dateISO: "2027-01-01T19:00:00+06:00",
   calendarStart: "20270101T120000Z",
   calendarEnd: "20270101T150000Z",
   time: "Evening",
@@ -18,7 +18,7 @@ export const invite = {
       dateISO: "2027-01-01T18:00:00+06:00", 
       when: "Friday, 1 January 2027", 
       time: "Evening", 
-      place: "ICCB Hall-1, Dhaka", 
+      place: "ICCB Hall-3, Dhaka", 
       blurb: "An evening of love, elegance, and celebration as we come together to honour the newlyweds and celebrate the beginning of their forever. A night made special by the presence of our beloved family and friends.", 
       image: "/invite/event.jpg" },
     
